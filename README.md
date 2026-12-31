@@ -352,3 +352,7 @@ The scripts overwrite their corresponding output files when the same test or ben
 - **OpenSSL header not found:** install `libssl-dev` and confirm `openssl/bn.h` is available to the compiler.
 - **Integration test cannot find an executable:** build `rsa_mpi` and `rsa_cuda` in the project root, or set `RSA_MPI_EXE` / `RSA_CUDA_EXE` to their absolute paths.
 - **MPI benchmark fails only at high process counts:** the default sweep includes counts up to 20 and may require hardware-thread slots. Adjust `MPI_PROCESS_COUNTS` to match the evaluation machine.
+
+## License
+
+The original project code is licensed under the [MIT License](LICENSE). Third-party materials retain their respective licenses and rights.
